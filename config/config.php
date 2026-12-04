@@ -33,7 +33,7 @@ if (PHP_SAPI !== 'cli' && !headers_sent()) {
         . "font-src 'self' data: https://fonts.gstatic.com; "
         . "img-src 'self' data: blob: https:; "
         . "media-src 'self' blob:; "
-        . "connect-src 'self' https://api.anthropic.com https://www.gstatic.com; "
+        . "connect-src 'self' blob: data: https://api.anthropic.com https://www.gstatic.com; "
         . "worker-src 'self' blob:; "
         . "object-src 'none'; "
         . "base-uri 'self'; "
