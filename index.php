@@ -484,8 +484,8 @@ $extraScripts = <<<HTML
    shows its own loading state) and lets the model win. */
 (function () {
   var go = function () { if (typeof initThree === 'function') initThree('hero3d'); };
-  if (document.readyState === 'complete') { go(); }
-  else { window.addEventListener('load', go, { once: true }); }
+  if (document.readyState !== 'loading') { go(); }
+else { document.addEventListener('DOMContentLoaded', go, { once: true }); }
 })();
 </script>
 HTML;

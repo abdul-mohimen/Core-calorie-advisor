@@ -1204,7 +1204,7 @@ function loadTrainer(container) {
   if (typeof THREE.GLTFLoader !== 'function') { fail('GLTFLoader script missing'); return; }
   
   // Timeout set to 8000ms (8 seconds)
-  const to = setTimeout(() => fail('timeout'), 8000);
+  const to = setTimeout(() => fail('timeout'), 60000);
 
   try {
     const loader = makeGLTFLoader();
